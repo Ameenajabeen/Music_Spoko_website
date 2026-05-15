@@ -37,6 +37,20 @@ header .song-side {
     width: 75%;
     background: #0b1320;
 }
+.user img{
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    border: 2px solid cyan;
+    object-fit: cover;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.user img:hover{
+    transform: scale(1.1);
+    box-shadow: 0 0 15px cyan;
+}
 header .master-play {
     width: 100%;
     height: 10%;
